@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Eletrotec Maringá | Orçamentos Elétricos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Solicite orçamento elétrico em Maringá e região. Atendimento profissional e rápido.">
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #0b0b0b;
+      color: #ffffff;
+    }
+    header {
+      background-color: #000;
+      padding: 30px 20px;
+      text-align: center;
+      border-bottom: 3px solid #d4af37;
+    }
+    header img {
+      max-width: 220px;
+      width: 100%;
+      height: auto;
+      margin-bottom: 10px;
+    }
+    header h1 {
+      margin: 0;
+      color: #d4af37;
+      font-size: 28px;
+    }
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    h2 {
+      color: #d4af37;
+      margin-bottom: 20px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 50px;
+    }
+    .service {
+      background: #1a1a1a;
+      padding: 20px;
+      border-left: 4px solid #d4af37;
+      border-radius: 8px;
+    }
+    .service h3 {
+      margin-top: 0;
+      color: #d4af37;
+    }
+    .form-box {
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 10px;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 14px;
+      border-radius: 6px;
+      border: none;
+      font-size: 14px;
+    }
+    button {
+      background-color: #d4af37;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { opacity: 0.9; }
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo-removebg-preview.png" alt="Eletrotec Maringá">
+  <h1>Eletrotec Maringá</h1>
+</header>
+
+<main>
+  <h2>Nossos Serviços</h2>
+  <div class="services">
+    <div class="service"><h3>Instalação Elétrica</h3><p>Instalações elétricas residenciais com segurança e padrão técnico.</p></div>
+    <div class="service"><h3>Manutenção Residencial</h3><p>Correções e adequações elétricas.</p></div>
+    <div class="service"><h3>Portão Eletrônico</h3><p>Automação e manutenção.</p></div>
+    <div class="service"><h3>Cerca Elétrica</h3><p>Soluções em segurança.</p></div>
+    <div class="service"><h3>Câmeras de Segurança</h3><p>Monitoramento residencial.</p></div>
+    <div class="service"><h3>Atendimento Emergencial</h3><p>Suporte rápido e confiável.</p></div>
+  </div>
+
+  <h2>Solicitar Orçamento</h2>
+  <div class="form-box">
+    <form>
+      <input type="text" placeholder="Nome completo" required>
+      <input type="text" placeholder="Cidade" required>
+      <input type="text" placeholder="Endereço" required>
+      <input type="tel" placeholder="Telefone / WhatsApp" required>
+      <select required>
+        <option value="">Selecione o serviço</option>
+        <option>Instalação Elétrica</option>
+        <option>Manutenção Residencial</option>
+        <option>Portão Eletrônico</option>
+        <option>Cerca Elétrica</option>
+        <option>Câmeras de Segurança</option>
+      </select>
+      <textarea rows="4" placeholder="Descreva sua necessidade"></textarea>
+      <button type="submit">Enviar Orçamento</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <p>Eletrotec Maringá • Alexandre Cayeiro • (44) 99861-0566</p>
+</footer>
+
+</body>
+</html>
